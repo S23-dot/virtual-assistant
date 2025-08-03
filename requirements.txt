@@ -1,0 +1,7 @@
+gTTS
+playsound==1.2.2
+SpeechRecognition
+wikipedia
+requests
+schedule
+feedparser
